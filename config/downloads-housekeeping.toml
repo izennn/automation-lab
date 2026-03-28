@@ -1,0 +1,30 @@
+[source]
+directory = "~/Downloads"
+min_age_hours = 24
+
+[destination]
+root = "~/Files/Downloads"
+
+[destinations]
+images = "~/Files/Downloads/images"
+documents = "~/Files/Downloads/documents"
+archives = "~/Files/Downloads/archives"
+installers = "~/Files/Downloads/installers"
+videos = "~/Files/Downloads/videos"
+audio = "~/Files/Downloads/audio"
+other = "~/Files/Downloads/other"
+
+[rules]
+images = [".png", ".jpg", ".jpeg", ".gif", ".webp", ".heic", ".svg"]
+documents = [".pdf", ".docx", ".doc", ".txt", ".md", ".csv", ".xlsx", ".xls", ".pptx", ".ppt"]
+archives = [".zip", ".tar", ".gz", ".bz2", ".rar", ".7z"]
+installers = [".dmg", ".pkg", ".iso"]
+videos = [".mp4", ".mov", ".mkv", ".avi"]
+audio = [".mp3", ".wav", ".m4a", ".flac"]
+
+[safety]
+collision_strategy = "rename"
+
+[runtime]
+log_file = "~/Desktop/automation-lab/logs/downloads-housekeeping.log"
+state_file = "~/Desktop/automation-lab/state/downloads-housekeeping-last-run.json"

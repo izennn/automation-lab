@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+logs/*.log
+state/*.json
+
+.DS_Store
+.codex-tmp/
